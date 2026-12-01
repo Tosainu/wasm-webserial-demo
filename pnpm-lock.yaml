@@ -12,8 +12,8 @@ importers:
         specifier: ^4.3.5
         version: 4.3.5(vite@8.4.0(jiti@2.7.0))
       daisyui:
-        specifier: ^5.7.50
-        version: 5.7.50
+        specifier: ^5.8.3
+        version: 5.8.3
       prettier:
         specifier: ^3.10.1
         version: 3.10.1
@@ -245,8 +245,8 @@ packages:
     peerDependencies:
       vite: ^5.2.0 || ^6 || ^7 || ^8
 
-  daisyui@5.7.50:
-    resolution: {integrity: sha512-+/LRqnTCoc7s/bJEKKwtJSwzeXCVdAmRdNmZeZzgHCaQ9PJyl7j+2V2U32GQDMyD+VDkP9e/+JGoC72Y1hLk7w==}
+  daisyui@5.8.3:
+    resolution: {integrity: sha512-BCMsfKOgxxYWt4tYezGkn9VR/4IUqtnPFRSBvBjavI3n8sfk2t0CE1oGk4yQJSsd5x6beT1oGZt/WUvVeEP40g==}
 
   detect-libc@2.1.2:
     resolution: {integrity: sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==}
@@ -645,7 +645,7 @@ snapshots:
       tailwindcss: 4.3.5
       vite: 8.4.0(jiti@2.7.0)
 
-  daisyui@5.7.50: {}
+  daisyui@5.8.3: {}
 
   detect-libc@2.1.2: {}
 
