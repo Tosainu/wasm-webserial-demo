@@ -2,7 +2,7 @@
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
     "daisyui": "^5.8.3",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.3",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "tailwindcss": "^4.3.5",
     "vite": "^8.4.0"
